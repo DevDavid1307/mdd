@@ -34,3 +34,10 @@ For each skill, use "show-me" to present the understanding developed
 in step 2 as `.why-changed/<bucket>-<name>.html` in Simplified Chinese.
 
 Include the skill name, `BEFORE..AFTER`, and generation time.
+
+Include a translated diff with additions and removals clearly marked; retain
+technical identifiers and diff markers. Translate naturally and concisely,
+preserving the original meaning and tone. When a translation choice affects
+understanding, compare alternatives in context; preserve ambiguity that
+context cannot resolve. Check the translation against the source and read it
+through. Show only the translation in the diff section.
