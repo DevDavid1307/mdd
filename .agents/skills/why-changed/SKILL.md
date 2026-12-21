@@ -35,8 +35,14 @@ in step 2 as `.why-changed/<bucket>-<name>.html` in Simplified Chinese.
 
 Include the skill name, `BEFORE..AFTER`, and generation time.
 
-Include a translated diff with additions and removals clearly marked; retain
-technical identifiers and diff markers. Translate naturally and concisely,
+Group the diff by change. For each group, first explain the previous and new
+behavior, then immediately show the translated passage with enough surrounding
+context to understand it. Highlight only the changed text. Show replacements
+inline, with the removed text struck through and the addition highlighted.
+Keep purely removed text struck through in its original context. Clearly mark
+additions and removals with diff markers as well as visual styling.
+
+Retain technical identifiers. Translate naturally and concisely,
 preserving the original meaning and tone. When a translation choice affects
 understanding, compare alternatives in context; preserve ambiguity that
 context cannot resolve. Check the translation against the source and read it
